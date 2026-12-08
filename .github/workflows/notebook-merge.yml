@@ -34,5 +34,6 @@ jobs:
       post-processing-script: 'scripts/jdaviz_image_replacement.sh'  # Adjust path as needed
       custom-runner-config: true  # Enable ci_config.txt lookup
     secrets:
+      A11Y_TOKEN: ${{ secrets.A11Y_TOKEN }}
       CASJOBS_USERID: ${{ secrets.CASJOBS_USERID }}
       CASJOBS_PW: ${{ secrets.CASJOBS_PW }}
