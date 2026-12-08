@@ -158,6 +158,7 @@ jobs:
       enable-html-build: true
       custom-runner-config: true  # Enable ci_config.txt lookup
     secrets:
+      A11Y_TOKEN: ${{ secrets.A11Y_TOKEN }}
       CASJOBS_USERID: ${{ secrets.CASJOBS_USERID }}
       CASJOBS_PW: ${{ secrets.CASJOBS_PW }}
 
@@ -177,6 +178,7 @@ jobs:
       enable-html-build: true
       custom-runner-config: true  # Enable ci_config.txt lookup
     secrets:
+      A11Y_TOKEN: ${{ secrets.A11Y_TOKEN }}
       CASJOBS_USERID: ${{ secrets.CASJOBS_USERID }}
       CASJOBS_PW: ${{ secrets.CASJOBS_PW }}
 
@@ -193,6 +195,7 @@ jobs:
       enable-storage: false
       enable-html-build: true
     secrets:
+      A11Y_TOKEN: ${{ secrets.A11Y_TOKEN }}
       CASJOBS_USERID: ${{ secrets.CASJOBS_USERID }}
       CASJOBS_PW: ${{ secrets.CASJOBS_PW }}
 
